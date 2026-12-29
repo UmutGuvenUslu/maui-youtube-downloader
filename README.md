@@ -27,7 +27,7 @@ Bağlantısı girilen YouTube videosunu ses veya video olarak cihaza kaydeden, .
 .NET 8 SDK ve .NET MAUI iş yükü (Visual Studio 2022'de ".NET Multi-platform App UI development") gerekir.
 
 ```bash
-git clone https://github.com/UmutGuvenUslu/.NET-Maui-Youtube-Downloader.git
+git clone https://github.com/UmutGuvenUslu/maui-youtube-downloader.git
 ```
 
 `okiyoutubeindirici.sln` dosyasını Visual Studio'da açın, hedef platformu seçin ve çalıştırın.
