@@ -1,48 +1,45 @@
-# 🎬 .NET MAUI YouTube Downloader
+# MAUI YouTube Downloader
 
-Bağlantısı girilen YouTube videosunu ses veya video olarak cihaza kaydeden, .NET MAUI ile yazılmış basit bir uygulama.
+A simple .NET MAUI app that takes a YouTube link and saves the video to the device as audio or video.
 
-![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-8.0-512BD4?logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120)
+## Features
 
-## Özellikler
+- **Download as audio:** saves the audio stream with the highest bitrate
+- **Download as video:** saves the best quality stream that contains both picture and sound
+- Lets you choose where to save the file with the system's save dialog
+- Does not need a YouTube API key
 
-- **Ses olarak indir:** en yüksek bit hızlı ses akışını kaydeder
-- **Video olarak indir:** görüntü ve sesi birlikte içeren akışlardan en yüksek kalitelisini kaydeder
-- Kayıt yeri, işletim sisteminin kaydetme penceresinden seçilir
-- YouTube API anahtarı gerekmez
+> The audio file is saved with an `.mp3` extension but is not converted to MP3; it keeps the original audio format provided by YouTube. There is no quality selection or progress bar.
 
-> Ses dosyası `.mp3` uzantısıyla kaydedilir ancak MP3'e dönüştürülmez; içerik YouTube'un sunduğu özgün ses biçimindedir. Kalite seçimi ve ilerleme çubuğu bulunmaz.
+## Tech stack
 
-## Kullanılan teknolojiler
-
-| Teknoloji | Kullanım |
+| Technology | Used for |
 | :--- | :--- |
-| .NET MAUI (.NET 8) | Arayüz ve uygulama; Android, iOS, Mac Catalyst ve Windows hedefleri |
-| [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) | Video bilgisi ve akışlar |
-| CommunityToolkit.Maui | Dosya kaydetme (`IFileSaver`) |
+| .NET MAUI (.NET 8) | Interface and app, targeting Android, iOS, Mac Catalyst and Windows |
+| [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) | Video information and streams |
+| CommunityToolkit.Maui | Saving files (`IFileSaver`) |
 
-## Kurulum
+## Getting started
 
-.NET 8 SDK ve .NET MAUI iş yükü (Visual Studio 2022'de ".NET Multi-platform App UI development") gerekir.
+You need the .NET 8 SDK and the .NET MAUI workload (".NET Multi-platform App UI development" in Visual Studio 2022).
 
 ```bash
 git clone https://github.com/UmutGuvenUslu/maui-youtube-downloader.git
 ```
 
-`okiyoutubeindirici.sln` dosyasını Visual Studio'da açın, hedef platformu seçin ve çalıştırın.
+Open `okiyoutubeindirici.sln` in Visual Studio, choose a target platform and run it.
 
-## Proje yapısı
+## Project structure
 
 ```text
 okiyoutubeindirici/
-├── MainPage.xaml        Arayüz
-├── MainPage.xaml.cs     İndirme işlemleri
-├── MauiProgram.cs       Uygulama ve servis yapılandırması
-├── Platforms/           Platforma özel dosyalar
-└── Resources/           Simge, yazı tipi ve stiller
+├── MainPage.xaml        Interface
+├── MainPage.xaml.cs     Download logic
+├── MauiProgram.cs       App and service configuration
+├── Platforms/           Platform-specific files
+└── Resources/           Icon, fonts and styles
 ```
 
-## Not
+## Note
 
-Yalnızca indirme hakkına sahip olduğunuz içeriklerde kullanın ve YouTube'un kullanım koşullarını göz önünde bulundurun.
+Only use it for content you have the right to download, and keep YouTube's terms of service in mind.
