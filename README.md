@@ -43,3 +43,7 @@ okiyoutubeindirici/
 ## Note
 
 Only use it for content you have the right to download, and keep YouTube's terms of service in mind.
+
+## License
+
+The source code is available under the [MIT License](LICENSE).
